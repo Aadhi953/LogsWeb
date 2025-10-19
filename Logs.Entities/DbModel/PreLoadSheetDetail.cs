@@ -1,0 +1,47 @@
+﻿using System;
+using System.Collections.Generic;
+
+namespace Logs.Entities.DbModel;
+
+public partial class PreLoadSheetDetail
+{
+    public int PlsdetId { get; set; }
+
+    public int PlsId { get; set; }
+
+    public int PlsNo { get; set; }
+
+    public int? SlNo { get; set; }
+
+    public bool? Ddst { get; set; }
+
+    public int? DocketId { get; set; }
+
+    public int? DocketNo { get; set; }
+
+    public string? ToStation { get; set; }
+
+    public string? DeliveryBranch { get; set; }
+
+    public string? UnloadAt { get; set; }
+
+    public int? StockPackets { get; set; }
+
+    public decimal? StockWeight { get; set; }
+
+    public decimal? StockCft { get; set; }
+
+    public int? TotalPackets { get; set; }
+
+    public decimal? TotalWeight { get; set; }
+
+    public decimal? TotalCft { get; set; }
+
+    public bool? DoorDelivery { get; set; }
+
+    public string? StockStatus { get; set; }
+
+    public string? DeliveryPriority { get; set; }
+
+    public int? StockDays { get; set; }
+}
